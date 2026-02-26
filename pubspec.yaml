@@ -1,0 +1,42 @@
+name: vpn_proxy_app
+description: A secure VPN-like proxy app for GeoNode
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # VPN and Network
+  connectivity_plus: ^5.0.2
+  network_tools: ^1.0.0
+  
+  # Security
+  flutter_secure_storage: ^10.0.0
+  local_auth: ^2.1.7
+  encrypt: ^5.0.3
+  crypto: ^3.0.3
+  
+  # UI
+  provider: ^6.1.1
+  loading_animation_widget: ^1.2.0
+  fluttertoast: ^8.2.4
+  
+  # Utilities
+  dio: ^5.4.0
+  permission_handler: ^11.3.0
+  device_info_plus: ^9.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/certificates/
